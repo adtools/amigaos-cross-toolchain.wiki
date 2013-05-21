@@ -1,0 +1,1 @@
+Welcome to the m68k-amigaos-toolchain wiki!
