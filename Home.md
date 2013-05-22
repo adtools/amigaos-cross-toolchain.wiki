@@ -14,6 +14,8 @@
 
 #### Gcc
 
+- Build feature matrix for 2.95.3, 3.4.6 and 4.x.
+- Assess which important features are missing from gcc 3 and 4. 
 - Add missing support for custom `data` and `bss` section in 3.4.6.
 - Use [vamos](https://github.com/cnvogelg/amitools) to run gcc testsuite.
 
