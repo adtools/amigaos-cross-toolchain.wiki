@@ -19,6 +19,7 @@
 
 #### Binutils
 
+- Fix crashes on 64-bit architecture.
 - Fix *GNU as* crash during *g++ 3.4.6* build (for both *binutils 2.9.1* and *2.14*).
 
 #### Tools
