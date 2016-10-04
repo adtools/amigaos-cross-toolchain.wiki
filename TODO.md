@@ -1,3 +1,16 @@
+### Binary releases
+
+- make build process prefix friendly, so it can nicely coexist with files in `/usr`
+- develop release procedure for source packages
+- ask people to prepare packages for their favorite distro
+
+### Testing
+
+- run DejaGNU test for binutils
+- use [vamos](https://github.com/cnvogelg/amitools) to run gcc testsuite
+
+### Components
+
 #### Libnix
 
 - Fix `amiga_bss.sc` (linker script template) to ensure that correct bss size is
@@ -12,10 +25,6 @@
 
 - Use [vamos](https://github.com/cnvogelg/amitools) to run amiga binaries (namely `zic`) during build phase.
 
-#### Gcc
-
-- Use [vamos](https://github.com/cnvogelg/amitools) to run gcc testsuite.
-
 #### Binutils
 
 - Fix crashes on 64-bit architecture.
@@ -24,11 +33,12 @@
 
 - Fix *hunk2aout* utility or rewrite it.
 
-#### Dependencies
+### Dependencies
 
-- Remove dependency on libamiga-bin (need *hunk2out* to do that).
+- remove dependency on libamiga-bin (need *hunk2out* to do that)
+- move fd2sfd to [adtools](https://github.com/adtools)
 
-#### Examples
+### Examples
 
-- Write bunch of simple programs to illustrate some amigaos specific features.
-  They'll be used as tests also.
+- Write several simple programs to illustrate some amigaos specific features.
+  They'll be used as tests as well.
