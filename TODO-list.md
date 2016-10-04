@@ -1,6 +1,3 @@
-amigaos-cross-toolchain wishlist
----
-
 #### Libnix
 
 - Fix `amiga_bss.sc` (linker script template) to ensure that correct bss size is
