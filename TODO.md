@@ -1,44 +1,42 @@
-### Binary releases
+## Binary releases
 
-- make build process prefix friendly, so it can nicely coexist with files in `/usr`
 - develop release procedure for source packages
 - ask people to prepare packages for their favorite distro
 
-### Testing
+## Testing
 
 - run DejaGNU test for binutils
 - use [vamos](https://github.com/cnvogelg/amitools) to run gcc testsuite
+- use [newlib](https://sourceware.org/git/gitweb.cgi?p=newlib-cygwin.git;a=tree;f=newlib/testsuite;h=154efa45e59570e49563df8ce40512dbd3555982;hb=HEAD) tests to check libnix completeness
 
-### Components
+## Components
 
-#### Libnix
+### Binutils
 
-- Fix `amiga_bss.sc` (linker script template) to ensure that correct bss size is
-  calculated.
-- Clear `bss` section on *Kickstart 1.3*.
-- Upgrade to *libnix 2.2*.
-- Merge *2.2* and *3.0* versions into *3.1*.
-- Support *gcc 3.x* constructor and destructor attributes:
-  `__CTOR_LIST__`, `__DTOR_LIST__`
+- clean up Amiga-specific code to make it easier to maintain
+- finish AmigaHunk support
+- fix crashes on 64-bit architecture
 
-#### Ixemul
+### Libnix
 
-- Use [vamos](https://github.com/cnvogelg/amitools) to run amiga binaries (namely `zic`) during build phase.
+- add header files from `ixemul.library` or use `*BSD` ones
+- merge *2.2* and *3.0* versions into *3.1*
 
-#### Binutils
+#### Needs more info
 
-- Fix crashes on 64-bit architecture.
+- fix `amiga_bss.sc` (linker script template) to ensure that correct bss size is
+  calculated
+- clear `bss` section on *Kickstart 1.3*
 
-#### Tools
+### Ixemul
 
-- Fix *hunk2aout* utility or rewrite it.
+- use [vamos](https://github.com/cnvogelg/amitools) to run amiga binaries (namely `zic`) during build phase
 
-### Dependencies
+## Dependencies
 
-- remove dependency on libamiga-bin (need *hunk2out* to do that)
-- move fd2sfd to [adtools](https://github.com/adtools)
+- remove dependency on libamiga-bin (need *AmigaHunk* library support in BFD)
 
-### Examples
+## Examples
 
 - Write several simple programs to illustrate some amigaos specific features.
   They'll be used as tests as well.
