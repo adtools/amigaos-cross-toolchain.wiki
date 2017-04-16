@@ -19,7 +19,7 @@ vasm and vlink will only run on 64 bit due to hardlinking of /lib64/ld-linux-x86
 * libnix 2.2 (standard ANSI/C library replacement for AmigaOS)
 * libm 5.4 (provides math library implementation for non-FPU Amigas)
 * vbcc toolchain including vasm 1.7h, vlink 0.15d and C standard library
-* IRA: a 68k disassembler/reassembler
+* IRA: portable M68000/010/020/030/040 reassembler for AmigaOS hunk-format
 * vda68k: portable M68k disassembler for 68000-68060, 68851, 68881, 68882
 
 # Installation
